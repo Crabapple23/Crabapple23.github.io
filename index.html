@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      var savedScheme = localStorage.getItem("color-scheme");
+      if (savedScheme === "light" || savedScheme === "dark") {
+        document.querySelector('meta[name="color-scheme"]').content = savedScheme;
+      }
+    } catch (e) {}
+  </script>
+  <title>Crabapple23 · 个人主页</title>
+  <meta name="description" content="Crabapple23 的个人主页与项目展示，托管于 GitHub Pages。">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">跳至主要内容</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="top">
+        <span class="brand-mark" aria-hidden="true">C23</span>
+        <span class="brand-name">Crabapple23</span>
+      </a>
+
+      <nav class="site-nav" aria-label="主导航">
+        <ul class="nav-list">
+          <li><a href="#about">关于我</a></li>
+          <li><a href="#projects">精选项目</a></li>
+          <li><a href="#skills">技术栈</a></li>
+          <li><a href="#contact">联系</a></li>
+        </ul>
+      </nav>
+
+      <button
+        type="button"
+        id="theme-toggle"
+        class="theme-toggle"
+        aria-label="切换浅色或深色主题"
+        aria-pressed="false"
+      >
+        <svg class="icon-sun" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+        </svg>
+        <svg class="icon-moon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+        <span class="visually-hidden" id="theme-toggle-text">切换主题</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <section class="hero" aria-labelledby="hero-heading">
+      <p class="hero-badge">GitHub Pages · 个人主页</p>
+      <h1 id="hero-heading" tabindex="-1">
+        你好，我是 <span class="accent-text">Crabapple23</span>
+      </h1>
+      <p class="hero-subtitle">
+        热衷于构建清晰、可靠且体验良好的软件工具与 Web 应用。这里记录我的开源项目、技术实践与日常探索。
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">查看项目</a>
+        <a href="https://github.com/Crabapple23" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
+          访问 GitHub
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M7 17L17 7M7 7h10v10"></path>
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <section id="about" class="section" aria-labelledby="about-heading">
+      <h2 id="about-heading" class="section-title">关于我</h2>
+      <div class="about-card card">
+        <p>
+          欢迎来到我的个人主页！目前这个站点基于纯静态 HTML、CSS 与原生 JavaScript 构建，直接托管在 GitHub Pages 上，无需额外构建工具即可快速更新。
+        </p>
+        <p>
+          你可以随时编辑 <code>index.html</code> 中的文字、项目卡片与链接，将这里打造成属于你自己的作品集、博客入口或个人名片。
+        </p>
+      </div>
+    </section>
+
+    <section id="projects" class="section" aria-labelledby="projects-heading">
+      <div class="section-header">
+        <h2 id="projects-heading" class="section-title">精选项目</h2>
+        <a href="https://github.com/Crabapple23?tab=repositories" class="section-link" target="_blank" rel="noopener noreferrer">
+          全部仓库 &rarr;
+        </a>
+      </div>
+
+      <div class="projects-grid">
+        <article class="card project-card">
+          <div class="project-meta">
+            <span class="tag">Web / 个人主页</span>
+            <span class="status-dot">进行中</span>
+          </div>
+          <h3>Crabapple23.github.io</h3>
+          <p>
+            基于 GitHub Pages 搭建的个人主页，支持跟随系统与手动切换浅色/深色主题、响应式布局与无障碍访问。
+          </p>
+          <div class="project-links">
+            <a href="https://github.com/Crabapple23/Crabapple23.github.io" target="_blank" rel="noopener noreferrer">源码仓库</a>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <div class="project-meta">
+            <span class="tag">示例项目 01</span>
+          </div>
+          <h3>效率工具 / 自动化脚本</h3>
+          <p>
+            这里可以展示你的桌面工具、命令行小插件或日常自动化工作流。点击下方链接替换为你的实际仓库地址。
+          </p>
+          <div class="project-links">
+            <a href="https://github.com/Crabapple23" target="_blank" rel="noopener noreferrer">查看详情</a>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <div class="project-meta">
+            <span class="tag">示例项目 02</span>
+          </div>
+          <h3>开源学习与实验</h3>
+          <p>
+            用于记录前端界面、后端服务或移动端开发的实验性项目与技术笔记，持续迭代完善中。
+          </p>
+          <div class="project-links">
+            <a href="https://github.com/Crabapple23" target="_blank" rel="noopener noreferrer">查看详情</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="section" aria-labelledby="skills-heading">
+      <h2 id="skills-heading" class="section-title">技术栈</h2>
+      <ul class="skills-list">
+        <li class="skill-pill">HTML5 &amp; CSS3</li>
+        <li class="skill-pill">JavaScript / TypeScript</li>
+        <li class="skill-pill">Vue 3</li>
+        <li class="skill-pill">Android / Kotlin</li>
+        <li class="skill-pill">Rust</li>
+        <li class="skill-pill">Git &amp; GitHub Pages</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="section" aria-labelledby="contact-heading">
+      <h2 id="contact-heading" class="section-title">联系与链接</h2>
+      <div class="contact-card card">
+        <p>如果你对我的项目感兴趣，或想交流技术与合作想法，欢迎通过以下方式联系我：</p>
+        <div class="contact-links">
+          <a href="https://github.com/Crabapple23" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
+            GitHub (@Crabapple23)
+          </a>
+          <a href="mailto:hello@example.com" class="btn btn-secondary">
+            发送邮件（请替换为你的邮箱）
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year">2026</span> Crabapple23. Hosted on GitHub Pages.</p>
+      <a href="#top" class="back-to-top">返回顶部 &uarr;</a>
+    </div>
+  </footer>
+</body>
+</html>
