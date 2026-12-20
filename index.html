@@ -18,6 +18,14 @@
   <script src="script.js" defer></script>
 </head>
 <body>
+  <div class="ambient-bg" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+  </div>
+  <canvas id="weather-canvas" class="weather-canvas" aria-hidden="true"></canvas>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
   <a href="#main-content" class="skip-link">跳至主要内容</a>
 
   <header class="site-header">
@@ -36,22 +44,61 @@
         </ul>
       </nav>
 
-      <button
-        type="button"
-        id="theme-toggle"
-        class="theme-toggle"
-        aria-label="切换浅色或深色主题"
-        aria-pressed="false"
-      >
-        <svg class="icon-sun" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <circle cx="12" cy="12" r="4"></circle>
-          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
-        </svg>
-        <svg class="icon-moon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-        </svg>
-        <span class="visually-hidden" id="theme-toggle-text">切换主题</span>
-      </button>
+      <div class="header-controls">
+        <div class="weather-switcher" role="group" aria-label="背景天气动效">
+          <button
+            type="button"
+            class="weather-btn"
+            data-weather="off"
+            aria-label="关闭天气动效"
+            aria-pressed="false"
+          >
+            <span>静</span>
+          </button>
+          <button
+            type="button"
+            class="weather-btn"
+            data-weather="rain"
+            aria-label="开启下雨动效"
+            aria-pressed="false"
+          >
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242"></path>
+              <path d="M8 19v2M12 17v4M16 19v2"></path>
+            </svg>
+            <span>雨</span>
+          </button>
+          <button
+            type="button"
+            class="weather-btn"
+            data-weather="snow"
+            aria-label="开启下雪动效"
+            aria-pressed="false"
+          >
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93 4.93 19.07"></path>
+            </svg>
+            <span>雪</span>
+          </button>
+        </div>
+
+        <button
+          type="button"
+          id="theme-toggle"
+          class="theme-toggle"
+          aria-label="切换浅色或深色主题"
+          aria-pressed="false"
+        >
+          <svg class="icon-sun" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <span class="visually-hidden" id="theme-toggle-text">切换主题</span>
+        </button>
+      </div>
     </div>
   </header>
 
