@@ -702,6 +702,12 @@ main,
   flex: 1;
 }
 
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
 .project-links a {
   color: var(--accent);
   text-decoration: none;

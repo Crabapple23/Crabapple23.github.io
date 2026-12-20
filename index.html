@@ -12,8 +12,8 @@
       }
     } catch (e) {}
   </script>
-  <title>Crabapple23 · 个人主页</title>
-  <meta name="description" content="Crabapple23 的个人主页与项目展示，托管于 GitHub Pages。">
+  <title>落雨海棠 · 个人主页</title>
+  <meta name="description" content="落雨海棠（Crabapple23）的个人主页与开源项目展示，托管于 GitHub Pages。">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
@@ -31,8 +31,8 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="#top" class="brand" id="top">
-        <span class="brand-mark" aria-hidden="true">C23</span>
-        <span class="brand-name">Crabapple23</span>
+        <span class="brand-mark" aria-hidden="true">棠</span>
+        <span class="brand-name">落雨海棠</span>
       </a>
 
       <nav class="site-nav" aria-label="主导航">
@@ -104,12 +104,12 @@
 
   <main id="main-content" class="container">
     <section class="hero" aria-labelledby="hero-heading">
-      <p class="hero-badge">GitHub Pages · 个人主页</p>
+      <p class="hero-badge">GitHub Pages · @Crabapple23</p>
       <h1 id="hero-heading" tabindex="-1">
-        你好，我是 <span class="accent-text">Crabapple23</span>
+        你好，我是 <span class="accent-text">落雨海棠</span>
       </h1>
       <p class="hero-subtitle">
-        热衷于构建清晰、可靠且体验良好的软件工具与 Web 应用。这里记录我的开源项目、技术实践与日常探索。
+        专注于 Android 工具开发、系统级实用应用与现代 Web 交互体验。这里展示我的开源项目与日常探索。
       </p>
       <div class="hero-actions">
         <a href="#projects" class="btn btn-primary">查看项目</a>
@@ -126,10 +126,10 @@
       <h2 id="about-heading" class="section-title">关于我</h2>
       <div class="about-card card">
         <p>
-          欢迎来到我的个人主页！目前这个站点基于纯静态 HTML、CSS 与原生 JavaScript 构建，直接托管在 GitHub Pages 上，无需额外构建工具即可快速更新。
+          我是 <strong>落雨海棠</strong>（GitHub: <code>@Crabapple23</code>），平时喜欢折腾 Android 原生开发、系统底层工具以及简洁克制的交互界面。
         </p>
         <p>
-          你可以随时编辑 <code>index.html</code> 中的文字、项目卡片与链接，将这里打造成属于你自己的作品集、博客入口或个人名片。
+          偏爱「只读克制、逻辑透明、开箱即用」的软件设计原则，目前维护着密码/通行密钥管理切换工具 <strong>Substitute</strong> 与快充协议证据分析工具 <strong>充了个电 (ChargeScope)</strong> 等开源项目。
         </p>
       </div>
     </section>
@@ -145,41 +145,45 @@
       <div class="projects-grid">
         <article class="card project-card">
           <div class="project-meta">
-            <span class="tag">Web / 个人主页</span>
-            <span class="status-dot">进行中</span>
+            <span class="tag">Android · Passkey / Autofill</span>
+            <span class="status-dot">开源</span>
           </div>
-          <h3>Crabapple23.github.io</h3>
+          <h3>Substitute</h3>
           <p>
-            基于 GitHub Pages 搭建的个人主页，支持跟随系统与手动切换浅色/深色主题、响应式布局与无障碍访问。
+            极简、现代的 Android 通行密钥提供者与密码管理器切换工具。基于 Jetpack Compose + Material 3 构建，支持 Shizuku 与 Root（Magisk / KernelSU / APatch）双通道授权。
+          </p>
+          <div class="project-links">
+            <a href="https://github.com/Crabapple23/Communication-Key-Management" target="_blank" rel="noopener noreferrer">源码仓库</a>
+            <a href="https://github.com/Crabapple23/Communication-Key-Management/releases" target="_blank" rel="noopener noreferrer">Releases</a>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <div class="project-meta">
+            <span class="tag">Android · 快充协议分析</span>
+            <span class="status-dot">开源</span>
+          </div>
+          <h3>充了个电 (ChargeScope)</h3>
+          <p>
+            面向 Android 的充电状态监测与快充协议证据分析工具。纯 Kotlin + Jetpack Compose 开发，无联网权限、纯本地只读监测，支持 L4–L1 证据分层、双电芯模式与高清报告导出。
+          </p>
+          <div class="project-links">
+            <a href="https://github.com/Crabapple23/ChargeScope" target="_blank" rel="noopener noreferrer">源码仓库</a>
+            <a href="https://github.com/Crabapple23/ChargeScope/releases" target="_blank" rel="noopener noreferrer">Releases</a>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <div class="project-meta">
+            <span class="tag">Web · GitHub Pages</span>
+            <span class="status-dot">运行中</span>
+          </div>
+          <h3>落雨海棠 · 个人主页</h3>
+          <p>
+            基于纯静态 HTML、CSS 与原生 JavaScript 打造的个人主页，支持高斯模糊毛玻璃质感、鼠标光感交互、深浅色主题与雨雪天气动效。
           </p>
           <div class="project-links">
             <a href="https://github.com/Crabapple23/Crabapple23.github.io" target="_blank" rel="noopener noreferrer">源码仓库</a>
-          </div>
-        </article>
-
-        <article class="card project-card">
-          <div class="project-meta">
-            <span class="tag">示例项目 01</span>
-          </div>
-          <h3>效率工具 / 自动化脚本</h3>
-          <p>
-            这里可以展示你的桌面工具、命令行小插件或日常自动化工作流。点击下方链接替换为你的实际仓库地址。
-          </p>
-          <div class="project-links">
-            <a href="https://github.com/Crabapple23" target="_blank" rel="noopener noreferrer">查看详情</a>
-          </div>
-        </article>
-
-        <article class="card project-card">
-          <div class="project-meta">
-            <span class="tag">示例项目 02</span>
-          </div>
-          <h3>开源学习与实验</h3>
-          <p>
-            用于记录前端界面、后端服务或移动端开发的实验性项目与技术笔记，持续迭代完善中。
-          </p>
-          <div class="project-links">
-            <a href="https://github.com/Crabapple23" target="_blank" rel="noopener noreferrer">查看详情</a>
           </div>
         </article>
       </div>
@@ -188,10 +192,12 @@
     <section id="skills" class="section" aria-labelledby="skills-heading">
       <h2 id="skills-heading" class="section-title">技术栈</h2>
       <ul class="skills-list">
+        <li class="skill-pill">Kotlin &amp; Jetpack Compose</li>
+        <li class="skill-pill">Android / Material 3</li>
+        <li class="skill-pill">Shizuku / Root 生态</li>
         <li class="skill-pill">HTML5 &amp; CSS3</li>
         <li class="skill-pill">JavaScript / TypeScript</li>
         <li class="skill-pill">Vue 3</li>
-        <li class="skill-pill">Android / Kotlin</li>
         <li class="skill-pill">Rust</li>
         <li class="skill-pill">Git &amp; GitHub Pages</li>
       </ul>
@@ -200,13 +206,13 @@
     <section id="contact" class="section" aria-labelledby="contact-heading">
       <h2 id="contact-heading" class="section-title">联系与链接</h2>
       <div class="contact-card card">
-        <p>如果你对我的项目感兴趣，或想交流技术与合作想法，欢迎通过以下方式联系我：</p>
+        <p>如果你对我的项目感兴趣，或想交流 Android / Web 开发与开源想法，欢迎在 GitHub 上找到我：</p>
         <div class="contact-links">
           <a href="https://github.com/Crabapple23" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
             GitHub (@Crabapple23)
           </a>
-          <a href="mailto:hello@example.com" class="btn btn-secondary">
-            发送邮件（请替换为你的邮箱）
+          <a href="https://github.com/Crabapple23?tab=repositories" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
+            全部开源仓库
           </a>
         </div>
       </div>
@@ -215,7 +221,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>&copy; <span id="current-year">2026</span> Crabapple23. Hosted on GitHub Pages.</p>
+      <p>&copy; <span id="current-year">2026</span> 落雨海棠 (@Crabapple23). Hosted on GitHub Pages.</p>
       <a href="#top" class="back-to-top">返回顶部 &uarr;</a>
     </div>
   </footer>
