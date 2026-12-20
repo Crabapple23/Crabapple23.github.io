@@ -14,6 +14,7 @@
   </script>
   <title>落雨海棠 · 个人主页</title>
   <meta name="description" content="落雨海棠（Crabapple23）的个人主页与开源项目展示，托管于 GitHub Pages。">
+  <link rel="icon" type="image/jpeg" href="assets/avatar.jpg">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
@@ -31,7 +32,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="#top" class="brand" id="top">
-        <span class="brand-mark" aria-hidden="true">棠</span>
+        <img src="assets/avatar.jpg" alt="" class="brand-avatar" width="34" height="34">
         <span class="brand-name">落雨海棠</span>
       </a>
 
@@ -39,6 +40,7 @@
         <ul class="nav-list">
           <li><a href="#about">关于我</a></li>
           <li><a href="#projects">精选项目</a></li>
+          <li><a href="#snake">代码贪吃蛇</a></li>
           <li><a href="#skills">技术栈</a></li>
           <li><a href="#contact">联系</a></li>
         </ul>
@@ -104,21 +106,39 @@
 
   <main id="main-content" class="container">
     <section class="hero" aria-labelledby="hero-heading">
-      <p class="hero-badge">GitHub Pages · @Crabapple23</p>
-      <h1 id="hero-heading" tabindex="-1">
-        你好，我是 <span class="accent-text">落雨海棠</span>
-      </h1>
-      <p class="hero-subtitle">
-        专注于 Android 工具开发、系统级实用应用与现代 Web 交互体验。这里展示我的开源项目与日常探索。
-      </p>
-      <div class="hero-actions">
-        <a href="#projects" class="btn btn-primary">查看项目</a>
-        <a href="https://github.com/Crabapple23" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
-          访问 GitHub
-          <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M7 17L17 7M7 7h10v10"></path>
-          </svg>
-        </a>
+      <div class="hero-layout">
+        <div class="hero-content">
+          <p class="hero-badge">GitHub Pages · @Crabapple23</p>
+          <h1 id="hero-heading" tabindex="-1">
+            你好，我是 <span class="accent-text">落雨海棠</span>
+          </h1>
+          <p class="hero-subtitle">
+            专注于 Android 工具开发、系统级实用应用与现代 Web 交互体验。这里展示我的开源项目与日常探索。
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">查看项目</a>
+            <a href="#snake" class="btn btn-secondary">玩一把代码贪吃蛇</a>
+            <a href="https://github.com/Crabapple23" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
+              访问 GitHub
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7 17L17 7M7 7h10v10"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-avatar-wrap">
+          <div class="hero-avatar-ring">
+            <img
+              src="assets/avatar.jpg"
+              alt="落雨海棠撑伞头像"
+              class="hero-avatar"
+              width="156"
+              height="156"
+              fetchpriority="high"
+            >
+          </div>
+        </div>
       </div>
     </section>
 
@@ -180,12 +200,56 @@
           </div>
           <h3>落雨海棠 · 个人主页</h3>
           <p>
-            基于纯静态 HTML、CSS 与原生 JavaScript 打造的个人主页，支持高斯模糊毛玻璃质感、鼠标光感交互、深浅色主题与雨雪天气动效。
+            基于纯静态 HTML、CSS 与原生 JavaScript 打造的个人主页，支持高斯模糊毛玻璃质感、鼠标光感交互、深浅色主题、雨雪天气动效与代码贪吃蛇小游戏。
           </p>
           <div class="project-links">
             <a href="https://github.com/Crabapple23/Crabapple23.github.io" target="_blank" rel="noopener noreferrer">源码仓库</a>
           </div>
         </article>
+      </div>
+    </section>
+
+    <section id="snake" class="section" aria-labelledby="snake-heading">
+      <div class="section-header">
+        <h2 id="snake-heading" class="section-title">代码贪吃蛇</h2>
+        <span class="snake-hint">GitHub 提交格风格 · 支持 AI 演示与手动游玩</span>
+      </div>
+
+      <div class="card snake-card">
+        <div class="snake-toolbar">
+          <div class="snake-stats">
+            <span id="snake-status" class="snake-status">自动演示中</span>
+            <span class="snake-metric">Commits: <strong id="snake-score">0</strong></span>
+            <span class="snake-metric">Best: <strong id="snake-best">0</strong></span>
+          </div>
+
+          <div class="snake-actions">
+            <button type="button" id="snake-play-btn" class="snake-btn snake-btn-primary">开始游戏</button>
+            <button type="button" id="snake-demo-btn" class="snake-btn">自动演示</button>
+            <button type="button" id="snake-reset-btn" class="snake-btn">重开</button>
+          </div>
+        </div>
+
+        <div class="snake-stage">
+          <canvas id="snake-canvas" aria-label="代码贪吃蛇游戏画布" tabindex="0"></canvas>
+          <div id="snake-overlay" class="snake-overlay" hidden>
+            <p id="snake-overlay-title" class="snake-overlay-title">游戏暂停</p>
+            <p id="snake-overlay-sub" class="snake-overlay-sub">按空格或点击继续</p>
+            <button type="button" id="snake-overlay-btn" class="btn btn-primary">继续游戏</button>
+          </div>
+        </div>
+
+        <div class="snake-footer">
+          <p class="snake-help">键盘 <code>↑ ↓ ← →</code> 或 <code>W A S D</code> 控制方向，<code>Space</code> 暂停；移动端可滑动或使用方向键。</p>
+          <div class="snake-pad" role="group" aria-label="贪吃蛇方向控制">
+            <button type="button" class="pad-btn pad-up" data-dir="up" aria-label="向上">&uarr;</button>
+            <div class="pad-row">
+              <button type="button" class="pad-btn" data-dir="left" aria-label="向左">&larr;</button>
+              <button type="button" class="pad-btn" data-dir="down" aria-label="向下">&darr;</button>
+              <button type="button" class="pad-btn" data-dir="right" aria-label="向右">&rarr;</button>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
